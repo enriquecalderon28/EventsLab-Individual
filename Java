@@ -1,0 +1,7 @@
+function cambiarEstilo() {
+    const parrafo = document.getElementById("parrafo");
+
+    parrafo.style.fontFamily = "Arial";
+    parrafo.style.fontSize = "24px";
+    parrafo.style.color = "blue";
+}

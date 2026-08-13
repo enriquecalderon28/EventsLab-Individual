@@ -1,0 +1,46 @@
+<section id="contenedor">
+    Texto original
+</section>
+
+<ul>
+    <li class="segundo">uno</li>
+    <li class="segundo">dos</li>
+</ul>
+
+<ol>
+    <li class="tercero">tres</li>
+</ol>
+
+<div class="pie-de-pagina">
+    Pie de página
+</div>
+// Seleccionar la sección con id "contenedor"
+const contenedor = document.getElementById("contenedor");
+
+// Seleccionar todos los elementos con clase "segundo"
+const segundos = document.querySelectorAll(".segundo");
+
+// Seleccionar el elemento "tercero" que está dentro de un <ol>
+const tercero = document.querySelector("ol .tercero");
+
+// Cambiar el texto del contenedor
+contenedor.textContent = "¡Hola!";
+
+// Seleccionar el div con clase "pie-de-pagina"
+const pie = document.querySelector("div.pie-de-pagina");
+
+// Añadir la clase "principal"
+pie.classList.add("principal");
+
+// Eliminar la clase "principal"
+pie.classList.remove("principal");
+
+// Crear un nuevo elemento li
+const nuevoLi = document.createElement("li");
+
+// Darle el texto "cuatro"
+nuevoLi.textContent = "cuatro";
+
+// Añadir el nuevo li al elemento ul
+const ul = document.querySelector("ul");
+ul.appendChild(nuevoLi);

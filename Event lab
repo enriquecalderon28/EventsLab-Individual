@@ -1,0 +1,2 @@
+<p id="parrafo">Este es el texto que cambiará de estilo.</p>
+<button onclick="cambiarEstilo()">Cambiar estilo</button>
